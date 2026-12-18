@@ -158,7 +158,7 @@ const config: Config = {
     prism: {
       theme: custom_code_themes,
       darkTheme: custom_code_themes,
-      additionalLanguages: ['bash','systemd','toml'],
+      additionalLanguages: ['bash','systemd','toml', 'ini'],
     },
   } satisfies Preset.ThemeConfig,
 };

@@ -71,30 +71,19 @@
         border-color: var(--ifm-color-primary);
     }
 
-    .theme-code-block,
-    .theme-code-block pre {
-        background-color: rgb(25, 25, 25) !important;
-    }
+    /* code bock */
+    --ifm-code-border-radius: 0.75rem;
 
     .theme-code-block {
         border: 1px solid rgba(102, 102, 102, 0.2);
-        border-radius: 0.8125rem;
     }
 
-    .theme-code-block div pre {
-        border-radius: 0.8125rem;
-    }
-
-    .codeBlockTitle_OeMC {
-        background-color: rgb(20, 20, 20);
-    }
-
-    .pagination-nav a {
-        border-radius: 0.8125rem;
+    .pagination-nav__link {
+        border-radius: 0.75rem;
         border: 1px solid var(--neko-card-color-border);
     }
 
-    .pagination-nav a:hover {
+    .pagination-nav__link:hover {
         border-color: var(--ifm-color-primary);
     }
 }
