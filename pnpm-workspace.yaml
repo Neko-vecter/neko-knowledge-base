@@ -1,0 +1,5 @@
+permissions:
+  '@swc/core':
+    build: true
+  core-js:
+    build: false
