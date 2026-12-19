@@ -34,7 +34,7 @@
         background-color: #0c0c0c;
     }
 
-    .clean-btn:hover {
+    .navbar__items .clean-btn:hover {
         background-color: #393939;
     }
 
@@ -104,7 +104,7 @@
         --ifm-navbar-link-color: #ffffff;
     }
 
-    .clean-btn {
+    .navbar__items .clean-btn {
         color: #dcdcdc;
     }
 }
