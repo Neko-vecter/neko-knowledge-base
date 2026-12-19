@@ -34,7 +34,7 @@
         background-color: #0c0c0c;
     }
 
-    .toggleButton_gllP:hover {
+    .clean-btn:hover {
         background-color: #393939;
     }
 
@@ -72,7 +72,15 @@
     }
 
     /* code bock */
-    --ifm-code-border-radius: 0.75rem;
+    .theme-code-block,
+    .theme-code-block pre {
+        background-color: rgb(25, 25, 25) !important;
+        --ifm-code-border-radius: 0.75rem;
+    }
+
+    .theme-code-block div pre {
+        border-radius: 0.75rem;
+    }
 
     .theme-code-block {
         border: 1px solid rgba(102, 102, 102, 0.2);
@@ -90,12 +98,13 @@
 
 [data-theme="light"] {
     --ifm-background-color: rgb(245, 245, 245);
+    --ifm-background-surface-color: rgb(241, 241, 241);
     .navbar {
         background-color: #0c0c0c;
         --ifm-navbar-link-color: #ffffff;
     }
 
-    .toggleButton_gllP {
+    .clean-btn {
         color: #dcdcdc;
     }
 }
@@ -104,4 +113,5 @@
     --ifm-background-color: #0f0f0f;
     --neko-card-color: rgb(25, 25, 25);
     --neko-card-color-border: rgba(102, 102, 102, 0.2);
+    --ifm-background-surface-color: rgb(25, 25, 25);
 }

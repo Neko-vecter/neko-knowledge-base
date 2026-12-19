@@ -1,0 +1,61 @@
+.admonition {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  
+  margin-bottom: 1em;
+
+  border: 1px solid rgba(102, 102, 102, 0.2);
+  border-radius: 0.75rem;
+  background: var(--ifm-background-surface-color);
+  box-shadow: none;
+}
+
+.admonitionHeading {
+  font: var(--ifm-heading-font-weight) var(--ifm-h5-font-size) /
+    var(--ifm-heading-line-height) var(--ifm-heading-font-family);
+  text-transform: capitalize;
+  font-size: 1rem;
+}
+
+/* Heading alone without content (does not handle fragment content) */
+.admonitionHeading:not(:last-child) {
+  margin-bottom: 0.3rem;
+}
+
+.admonitionHeading code {
+  text-transform: none;
+}
+
+.admonitionIcon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 0.4em;
+  color: var(--ifm-alert-border-color);
+}
+
+/* Inset accent line */
+.admonition::before {
+  content: '';
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  left: 6px;
+
+  width: 2px;
+  border-radius: 2px;
+  background: var(--ifm-alert-border-color);
+}
+
+
+
+.admonitionIcon svg {
+  display: inline-block;
+  width: 1.125rem;
+  height: 1.125rem;
+  fill: var(--ifm-alert-border-color);
+}
+
+.admonitionContent > :last-child {
+  margin-bottom: 0;
+}
